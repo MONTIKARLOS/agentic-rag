@@ -1,4 +1,4 @@
-wefwevv# Agentic RAG System
+wefwsdcddvevv# Agentic RAG System
 
 An intelligent document assistant that handles both unstructured text (PDF, TXT, Word, Markdown) via semantic vector search and structured tabular data (CSV, Excel, JSON) via SQL queries. Built with a Python FastAPI backend and React frontend, styled similar to OpenWebUI.
 
